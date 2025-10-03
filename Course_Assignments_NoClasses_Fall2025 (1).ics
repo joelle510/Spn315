@@ -1,0 +1,250 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Course Assignments Calendar//EN
+BEGIN:VEVENT
+SUMMARY:Weekly Vocabulary Journal 6
+DTSTART;TZID=America/New_York:20251004T235900
+DTEND;TZID=America/New_York:20251005T005900
+UID:Weekly_Vocabulary_Journal_6@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:04-03 Viaje en crucero de 20 días (Avanzado)
+DTSTART;TZID=America/New_York:20251006T150000
+DTEND;TZID=America/New_York:20251006T160000
+UID:04-03_Viaje_en_crucero_de_20_días_(Avanzado)@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toggl Time-Tracking Report 6
+DTSTART;TZID=America/New_York:20251006T235900
+DTEND;TZID=America/New_York:20251007T005900
+UID:Toggl_Time-Tracking_Report_6@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:04-04 Deportes extremos o un viaje en el futuro (Avanzado)
+DTSTART;TZID=America/New_York:20251008T150000
+DTEND;TZID=America/New_York:20251008T160000
+UID:04-04_Deportes_extremos_o_un_viaje_en_el_futuro_(Avanzado)@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:05-01 Boston, ¿ciudad sustentable?
+DTSTART;TZID=America/New_York:20251010T150000
+DTEND;TZID=America/New_York:20251010T160000
+UID:05-01_Boston,_¿ciudad_sustentable?@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Weekly Vocabulary Journal 7
+DTSTART;TZID=America/New_York:20251011T235900
+DTEND;TZID=America/New_York:20251012T005900
+UID:Weekly_Vocabulary_Journal_7@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toggl Time-Tracking Report 7
+DTSTART;TZID=America/New_York:20251013T235900
+DTEND;TZID=America/New_York:20251014T005900
+UID:Toggl_Time-Tracking_Report_7@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Weekly Vocabulary Journal 8
+DTSTART;TZID=America/New_York:20251018T235900
+DTEND;TZID=America/New_York:20251019T005900
+UID:Weekly_Vocabulary_Journal_8@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toggl Time-Tracking Report 8
+DTSTART;TZID=America/New_York:20251020T235900
+DTEND;TZID=America/New_York:20251021T005900
+UID:Toggl_Time-Tracking_Report_8@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Weekly Vocabulary Journal 9
+DTSTART;TZID=America/New_York:20251025T235900
+DTEND;TZID=America/New_York:20251026T005900
+UID:Weekly_Vocabulary_Journal_9@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toggl Time-Tracking Report 9
+DTSTART;TZID=America/New_York:20251027T235900
+DTEND;TZID=America/New_York:20251028T005900
+UID:Toggl_Time-Tracking_Report_9@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Juego de roles 1 (Avanzado) - EN PARES
+DTSTART;TZID=America/New_York:20251027T235900
+DTEND;TZID=America/New_York:20251028T005900
+UID:Juego_de_roles_1_(Avanzado)_-_EN_PARES@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Juego de roles 2 (Superior) - INDIVIDUAL
+DTSTART;TZID=America/New_York:20251029T235900
+DTEND;TZID=America/New_York:20251030T005900
+UID:Juego_de_roles_2_(Superior)_-_INDIVIDUAL@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Juego de roles 3 (Avanzado) - EN PARES
+DTSTART;TZID=America/New_York:20251031T235900
+DTEND;TZID=America/New_York:20251101T005900
+UID:Juego_de_roles_3_(Avanzado)_-_EN_PARES@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Weekly Vocabulary Journal 10
+DTSTART;TZID=America/New_York:20251101T235900
+DTEND;TZID=America/New_York:20251102T005900
+UID:Weekly_Vocabulary_Journal_10@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toggl Time-Tracking Report 10
+DTSTART;TZID=America/New_York:20251103T235900
+DTEND;TZID=America/New_York:20251104T005900
+UID:Toggl_Time-Tracking_Report_10@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Juego de roles 4 (Superior) - INDIVIDUAL
+DTSTART;TZID=America/New_York:20251103T235900
+DTEND;TZID=America/New_York:20251104T005900
+UID:Juego_de_roles_4_(Superior)_-_INDIVIDUAL@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Juego de roles 5 (Avanzado) - EN PARES
+DTSTART;TZID=America/New_York:20251105T235900
+DTEND;TZID=America/New_York:20251106T005900
+UID:Juego_de_roles_5_(Avanzado)_-_EN_PARES@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Juego de roles 6 (Superior) - INDIVIDUAL
+DTSTART;TZID=America/New_York:20251107T235900
+DTEND;TZID=America/New_York:20251108T005900
+UID:Juego_de_roles_6_(Superior)_-_INDIVIDUAL@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Weekly Vocabulary Journal 11
+DTSTART;TZID=America/New_York:20251108T235900
+DTEND;TZID=America/New_York:20251109T005900
+UID:Weekly_Vocabulary_Journal_11@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toggl Time-Tracking Report 11
+DTSTART;TZID=America/New_York:20251110T235900
+DTEND;TZID=America/New_York:20251111T005900
+UID:Toggl_Time-Tracking_Report_11@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Juego de roles 7 (Avanzado) - EN PARES
+DTSTART;TZID=America/New_York:20251110T235900
+DTEND;TZID=America/New_York:20251111T005900
+UID:Juego_de_roles_7_(Avanzado)_-_EN_PARES@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Juego de roles 8 (Superior) - INDIVIDUAL
+DTSTART;TZID=America/New_York:20251112T235900
+DTEND;TZID=America/New_York:20251113T005900
+UID:Juego_de_roles_8_(Superior)_-_INDIVIDUAL@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Juego de roles 9 (Avanzado) - EN PARES
+DTSTART;TZID=America/New_York:20251114T235900
+DTEND;TZID=America/New_York:20251115T005900
+UID:Juego_de_roles_9_(Avanzado)_-_EN_PARES@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Weekly Vocabulary Journal 12
+DTSTART;TZID=America/New_York:20251115T235900
+DTEND;TZID=America/New_York:20251116T005900
+UID:Weekly_Vocabulary_Journal_12@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toggl Time-Tracking Report 12
+DTSTART;TZID=America/New_York:20251117T235900
+DTEND;TZID=America/New_York:20251118T005900
+UID:Toggl_Time-Tracking_Report_12@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Juego de roles 10 (Superior) - INDIVIDUAL
+DTSTART;TZID=America/New_York:20251117T235900
+DTEND;TZID=America/New_York:20251118T005900
+UID:Juego_de_roles_10_(Superior)_-_INDIVIDUAL@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Juego de roles 11 (Avanzado) - EN PARES
+DTSTART;TZID=America/New_York:20251119T235900
+DTEND;TZID=America/New_York:20251120T005900
+UID:Juego_de_roles_11_(Avanzado)_-_EN_PARES@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Juego de roles 12 (Superior) - INDIVIDUAL
+DTSTART;TZID=America/New_York:20251121T235900
+DTEND;TZID=America/New_York:20251122T005900
+UID:Juego_de_roles_12_(Superior)_-_INDIVIDUAL@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Weekly Vocabulary Journal 13
+DTSTART;TZID=America/New_York:20251122T235900
+DTEND;TZID=America/New_York:20251123T005900
+UID:Weekly_Vocabulary_Journal_13@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toggl Time-Tracking Report 13
+DTSTART;TZID=America/New_York:20251124T235900
+DTEND;TZID=America/New_York:20251125T005900
+UID:Toggl_Time-Tracking_Report_13@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Juego de roles 13 (Avanzado) - EN PARES
+DTSTART;TZID=America/New_York:20251124T235900
+DTEND;TZID=America/New_York:20251125T005900
+UID:Juego_de_roles_13_(Avanzado)_-_EN_PARES@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Weekly Vocabulary Journal 14
+DTSTART;TZID=America/New_York:20251129T235900
+DTEND;TZID=America/New_York:20251130T005900
+UID:Weekly_Vocabulary_Journal_14@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toggl Time-Tracking Report 14
+DTSTART;TZID=America/New_York:20251201T235900
+DTEND;TZID=America/New_York:20251202T005900
+UID:Toggl_Time-Tracking_Report_14@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Juego de roles 14 (Superior) - INDIVIDUAL
+DTSTART;TZID=America/New_York:20251201T235900
+DTEND;TZID=America/New_York:20251202T005900
+UID:Juego_de_roles_14_(Superior)_-_INDIVIDUAL@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Juego de roles 15 (Avanzado) - EN PARES
+DTSTART;TZID=America/New_York:20251203T235900
+DTEND;TZID=America/New_York:20251204T005900
+UID:Juego_de_roles_15_(Avanzado)_-_EN_PARES@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Weekly Vocabulary Journal 15
+DTSTART;TZID=America/New_York:20251206T235900
+DTEND;TZID=America/New_York:20251207T005900
+UID:Weekly_Vocabulary_Journal_15@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toggl Time-Tracking Report 15
+DTSTART;TZID=America/New_York:20251208T235900
+DTEND;TZID=America/New_York:20251209T005900
+UID:Toggl_Time-Tracking_Report_15@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Weekly Vocabulary Journal 16
+DTSTART;TZID=America/New_York:20251213T235900
+DTEND;TZID=America/New_York:20251214T005900
+UID:Weekly_Vocabulary_Journal_16@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toggl Time-Tracking Report 16
+DTSTART;TZID=America/New_York:20251215T235900
+DTEND;TZID=America/New_York:20251216T005900
+UID:Toggl_Time-Tracking_Report_16@coursecalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Upload Official OPI Result (PDF)
+DTSTART;TZID=America/New_York:20251218T170000
+DTEND;TZID=America/New_York:20251218T180000
+UID:Upload_Official_OPI_Result_(PDF)@coursecalendar
+END:VEVENT
+END:VCALENDAR
